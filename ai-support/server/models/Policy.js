@@ -1,0 +1,3 @@
+const { Schema, model } = require('mongoose');
+const ref = (r) => ({ type: Schema.Types.ObjectId, ref: r, required: true, index: true });
+module.exports = model('Policy', new Schema({ code: { type: String, required: true, unique: true }, title: { type: String, required: true }, text: { type: String, required: true }, categories: [String], conditions: { type: Schema.Types.Mixed, default: {} }, effect: { type: String, enum: ['allow', 'deny', 'require'], required: true }, resolutions: [String], overrides: [String], active: { type: Boolean, default: true } }, { timestamps: true, minimize: false }));
