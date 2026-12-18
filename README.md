@@ -14,6 +14,7 @@ A MERN-stack MVP that understands customer complaints, asks only for missing det
 - Conflict detection: contradictory policies and unsupported issues are escalated
 - Admin dashboard: statistics, policy management, escalations, conversation review
 - Mock mode, so it runs with no API key
+<img width="1335" height="602" alt="image" src="https://github.com/user-attachments/assets/26831ad2-01f1-4a9e-9c16-cdd6fc17e751" />
 
 ## Tech stack
 
@@ -42,6 +43,9 @@ Customer message
 - Damaged products qualify for refund or replacement, including personalized ones. Personalized undamaged products cannot be returned. Unused products can be returned within seven days.
 - Duplicate payments have no policy, so they are escalated.
 - If an allow policy and a deny policy both match and neither overrides the other, the case is escalated.
+<img width="1203" height="490" alt="image" src="https://github.com/user-attachments/assets/1fbcc597-91ba-42d4-9062-634ead788516" />
+
+<img width="1194" height="530" alt="image" src="https://github.com/user-attachments/assets/389c9241-cfe7-4b29-952e-d8e2791ccc41" />
 
 ## Project structure
 
